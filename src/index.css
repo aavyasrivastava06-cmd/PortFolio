@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes travel {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(600%);
+  }
+}
+
+@keyframes arrowMove {
+  0% {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+
+  30% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(20px);
+    opacity: 0;
+  }
+}
+
+@keyframes glowPulse {
+  0% {
+    filter: drop-shadow(0 0 4px #8b5cf6);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 14px #06b6d4);
+  }
+
+  100% {
+    filter: drop-shadow(0 0 4px #8b5cf6);
+  }
+}
+@keyframes timelineMove {
+
+  0% {
+    transform: translateY(-120%);
+  }
+
+  100% {
+    transform: translateY(700%);
+  }
+}
+
+@keyframes travelLine {
+
+  0% {
+    transform: translateX(-120%);
+  }
+
+  100% {
+    transform: translateX(600%);
+  }
+}
+/* Because this is the section recruiters/clients care about MOST. */
