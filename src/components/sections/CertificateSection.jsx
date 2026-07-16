@@ -10,11 +10,15 @@ import {
 // CERTIFICATE IMAGES
 import designImage from "../../assets/images/certificates/designthinking.png";
 import oracleImage from "../../assets/images/certificates/oracle.png";
+import javafullstackImage from "../../assets/images/certificates/javafullstack.png";
+import internshipImage from "../../assets/images/certificates/internship.png";
 // import dsaImage from "../../assets/images/certificates/dsa-cert.png";
 
 // CERTIFICATE PDFs
 import designPdf from "../../assets/pdfs/certificates/designthinking.pdf";
 import oraclePdf from "../../assets/pdfs/certificates/oracle.pdf";
+import javafullstackPdf from "../../assets/pdfs/certificates/JavaFullStack.pdf";
+import internshipPdf from "../../assets/pdfs/certificates/Internship.pdf";
 // import dsaPdf from "../../assets/pdfs/certificates/dsa-cert.pdf";
 
 function CertificateSection() {
@@ -38,6 +42,24 @@ function CertificateSection() {
       image: oracleImage,
 
       pdf: oraclePdf,
+    },
+    {
+      title: "Java Full Stack Developer",
+
+      issuer: "EduSkills",
+
+      image: javafullstackImage,
+
+      pdf: javafullstackPdf,
+    },
+    {
+      title: "Internship Certificate",
+
+      issuer: "EduSkills",
+
+      image: internshipImage,
+
+      pdf: internshipPdf,
     },
 
     // {

@@ -12,7 +12,7 @@ function AboutSection() {
 
     const lifeFlow = [
         {
-            title: "Born  08/10/2004",
+            title: "Born  06/10/2004",
             icon: <FaBaby />,
         },
 
